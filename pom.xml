@@ -9,7 +9,7 @@
     <version>7</version>
   </parent>
 
-  <groupId>com.squareup.okhttp3</groupId>
+  <groupId>io.github.intoloveling</groupId>
   <artifactId>parent</artifactId>
   <version>3.12.14</version>
   <packaging>pom</packaging>

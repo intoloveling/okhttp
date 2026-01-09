@@ -687,7 +687,7 @@ upgrade from the 2.x API to the 3.x API mechanically and without risk.
 Because the release includes breaking API changes, we're changing the project's
 package name from `com.squareup.okhttp` to `okhttp3`. This should make it
 possible for large applications to migrate incrementally. The Maven group ID
-is now `com.squareup.okhttp3`. For an explanation of this strategy, see Jake
+is now `io.github.intoloveling`. For an explanation of this strategy, see Jake
 Wharton's post, [Java Interoperability Policy for Major Version
 Updates][major_versions].
 

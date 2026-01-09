@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <parent>
-    <groupId>com.squareup.okhttp3.sample</groupId>
+    <groupId>io.github.intoloveling.sample</groupId>
     <artifactId>sample-parent</artifactId>
     <version>3.12.14</version>
   </parent>
@@ -14,17 +14,17 @@
 
   <dependencies>
     <dependency>
-      <groupId>com.squareup.okhttp3</groupId>
+      <groupId>io.github.intoloveling</groupId>
       <artifactId>okhttp</artifactId>
       <version>${project.version}</version>
     </dependency>
     <dependency>
-      <groupId>com.squareup.okhttp3</groupId>
+      <groupId>io.github.intoloveling</groupId>
       <artifactId>mockwebserver</artifactId>
       <version>${project.version}</version>
     </dependency>
     <dependency>
-      <groupId>com.squareup.okhttp3</groupId>
+      <groupId>io.github.intoloveling</groupId>
       <artifactId>okhttp-tls</artifactId>
       <version>${project.version}</version>
     </dependency>

@@ -9,7 +9,7 @@ Download
 Download [the latest JAR][3] or configure this dependency:
 
 ```kotlin
-implementation("com.squareup.okhttp3:okhttp:3.12.14")
+implementation("io.github.intoloveling:okhttp:3.12.14")
 ```
 
 Snapshots of the development version are available in [Sonatype's `snapshots` repository][snap].
@@ -26,7 +26,7 @@ MockWebServer coupling with OkHttp is essential for proper testing of HTTP/2 so 
 
 Download [the latest JAR][4] or configure this dependency:
 ```xml
-testImplementation("com.squareup.okhttp3:mockwebserver:3.12.14")
+testImplementation("io.github.intoloveling:mockwebserver:3.12.14")
 ```
 
 R8 / ProGuard
@@ -56,6 +56,6 @@ License
 
  [1]: https://square.github.io/okhttp
  [2]: https://github.com/square/okhttp/wiki
- [3]: https://search.maven.org/remote_content?g=com.squareup.okhttp3&a=okhttp&v=LATEST
- [4]: https://search.maven.org/remote_content?g=com.squareup.okhttp3&a=mockwebserver&v=LATEST
+ [3]: https://search.maven.org/remote_content?g=io.github.intoloveling&a=okhttp&v=LATEST
+ [4]: https://search.maven.org/remote_content?g=io.github.intoloveling&a=mockwebserver&v=LATEST
  [snap]: https://oss.sonatype.org/content/repositories/snapshots/

@@ -143,7 +143,7 @@ server.setDispatcher(dispatcher);
 Get MockWebServer via Maven:
 ```xml
 <dependency>
-  <groupId>com.squareup.okhttp3</groupId>
+  <groupId>io.github.intoloveling</groupId>
   <artifactId>mockwebserver</artifactId>
   <version>(insert latest version)</version>
   <scope>test</scope>
@@ -152,7 +152,7 @@ Get MockWebServer via Maven:
 
 or via Gradle 
 ```groovy
-testImplementation 'com.squareup.okhttp3:mockwebserver:(insert latest version)'
+testImplementation 'io.github.intoloveling:mockwebserver:(insert latest version)'
 ```
 
 ### License

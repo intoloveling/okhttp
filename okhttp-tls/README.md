@@ -229,7 +229,7 @@ Download
 Get via Maven:
 ```xml
 <dependency>
-  <groupId>com.squareup.okhttp3</groupId>
+  <groupId>io.github.intoloveling</groupId>
   <artifactId>okhttp-tls</artifactId>
   <version>(insert latest version)</version>
 </dependency>
@@ -237,7 +237,7 @@ Get via Maven:
 
 or via Gradle
 ```groovy
-implementation 'com.squareup.okhttp3:okhttp-tls:(insert latest version)'
+implementation 'io.github.intoloveling:okhttp-tls:(insert latest version)'
 ```
 
  [held_certificate]: http://square.github.io/okhttp/3.x/okhttp-tls/okhttp3/tls/HeldCertificate.html
